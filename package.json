@@ -1,0 +1,13 @@
+{
+  "name": "@vmvarela/tsconfig",
+  "version": "0.0.0-development",
+  "description": "Shared TypeScript configurations for @vmvarela projects",
+  "type": "module",
+  "files": ["*.json"],
+  "scripts": {
+    "build": "echo 'no build step'",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=24.0.0" },
+  "publishConfig": { "access": "public" }
+}
